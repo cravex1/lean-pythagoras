@@ -1,0 +1,5 @@
+name = "pythagoras"
+defaultTargets = ["Pythagoras"]
+
+[[lean_lib]]
+name = "Pythagoras"
